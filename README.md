@@ -11,10 +11,11 @@
   <a href="https://instagram.com/musyafak_haz">
     <img src="https://img.shields.io/badge/Instagram-0f172a?style=for-the-badge&logo=instagram&logoColor=38bdf8" alt="Instagram" />
   </a>
-  <a href="mailto:musyafakha05@gmail.com">
+  <a href="mailto:musyafakhz05@gmail.com">
     <img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
   </a>
 </p>
+
 ```json
 {
   "about_me": {
