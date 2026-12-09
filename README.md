@@ -15,12 +15,15 @@
     <img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
   </a>
 </p>
-
 ```json
 {
   "about_me": {
     "role": "Informatics Student @ UPNVJT | Full-Stack & AI Developer",
-    "summary": "Building end-to-end web applications, REST APIs, and applied machine learning models from data processing to deployment.",
+    "summary": [
+      "Building end-to-end web applications and REST APIs,",
+      "plus applied machine learning models,",
+      "from data processing to deployment."
+    ],
     "focus_areas": [
       "Full-Stack Web & REST APIs",
       "Applied Machine Learning & AI",
@@ -54,6 +57,6 @@
 </p>
 
 <p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=MusHdzmn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="GitHub Stats" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MusHdzmn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Top Languages" />
+  <img width="48%" src="https://raw.githubusercontent.com/MusHdzmn/MusHdzmn/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
+  <img width="48%" src="https://raw.githubusercontent.com/MusHdzmn/MusHdzmn/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Language" />
 </p>
