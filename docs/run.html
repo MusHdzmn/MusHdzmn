@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>aboutme.js · MusHdzmn</title>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--bd:#30363d;--tx:#e6edf3;--mut:#8b949e;--grn:#3fb950;--grn2:#238636}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:var(--bg);color:var(--tx);font-family:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace}
+body{display:flex;flex-direction:column;align-items:center;padding:clamp(12px,3vw,40px);background:radial-gradient(900px 400px at 50% -10%,rgba(63,185,80,.12),transparent 70%),var(--bg)}
+.win{width:min(980px,100%);border:1px solid var(--bd);border-radius:12px;background:var(--panel);overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--bd);background:#0d1117}
+.dots{display:flex;gap:7px}.dots i{width:11px;height:11px;border-radius:50%;background:#30363d;display:block}
+.fn{flex:1;color:var(--mut);font-size:13px}
+button,a.btn{font:700 12px/1 inherit;font-family:inherit;border-radius:6px;padding:9px 14px;cursor:pointer;border:1px solid var(--bd);background:#21262d;color:var(--tx);text-decoration:none}
+button:hover,a.btn:hover{border-color:var(--mut)}
+#run{background:var(--grn2);border-color:rgba(240,246,252,.1);color:#fff}
+#run:hover{background:#2ea043}
+kbd{font:inherit;opacity:.7;margin-left:6px}
+.ed{position:relative;height:clamp(250px,42vh,380px);background:var(--bg)}
+.ed pre,.ed textarea{position:absolute;inset:0;margin:0;padding:16px 18px;font:13.5px/1.6 ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace;tab-size:2;white-space:pre;overflow:auto;border:0;outline:0;letter-spacing:0}
+.ed pre{pointer-events:none;color:var(--tx);overflow:hidden}
+.ed textarea{background:transparent;color:transparent;caret-color:var(--tx);resize:none;-webkit-text-fill-color:transparent}
+.ed textarea::selection{background:rgba(56,139,253,.35);-webkit-text-fill-color:transparent}
+.k{color:#ff7b72}.s{color:#a5d6ff}.n{color:#79c0ff}.c{color:#8b949e;font-style:italic}.f{color:#d2a8ff}
+.term{border-top:1px solid var(--bd);background:#010409;min-height:200px;padding:14px 18px 18px;font-size:13.5px;line-height:1.65}
+.term .cmd{color:var(--mut)}.term .cmd b{color:var(--grn);font-weight:700}
+#out{white-space:pre-wrap;word-break:break-word}
+#out .err{color:#ff7b72}
+.cur{display:inline-block;width:8px;height:15px;background:var(--grn);vertical-align:-2px;animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+.foot{margin-top:14px;color:var(--mut);font-size:12px;display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.foot a{color:var(--grn)}
+</style></head><body>
+<div class="win">
+  <div class="bar"><div class="dots"><i></i><i></i><i></i></div><span class="fn">aboutme.js</span>
+    <button id="reset" title="Restore original code">Reset</button><button id="run">▶ Run<kbd>Ctrl+↵</kbd></button></div>
+  <div class="ed"><pre id="hl" aria-hidden="true"></pre><textarea id="src" spellcheck="false" wrap="off" aria-label="JavaScript code"></textarea></div>
+  <div class="term"><div class="cmd"><b>$</b> node aboutme.js</div><div id="out"><span class="cur"></span></div></div>
+</div>
+<div class="foot"><span>Edit the code, then press Run. It runs in a sandbox in your browser.</span><a href="https://github.com/MusHdzmn">← back to profile</a></div>
+<script>
+const ORIGINAL="const aboutMe = {\n  role: \"Informatics Student @ UPNVJT | Full-Stack & AI Developer\",\n  summary: [\n    \"Building end-to-end web applications and REST APIs,\",\n    \"plus applied machine learning models,\",\n    \"from data processing to deployment.\",\n  ],\n  focusAreas: [\n    \"Full-Stack Web & REST APIs\",\n    \"Applied Machine Learning & AI\",\n    \"UI/UX & Practical System Design\",\n  ],\n  note: \"Always iterating and shipping.\",\n};\n\nconsole.log(aboutMe.role);\naboutMe.summary.forEach((l) => console.log(\" \", l));\naboutMe.focusAreas.forEach((f, i) => console.log(` ${i + 1}. ${f}`));\nconsole.log(aboutMe.note);";
+const src=document.getElementById('src'),hl=document.getElementById('hl'),out=document.getElementById('out');
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const RX=/(\/\/[^\n]*)|("(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'|`(?:[^`\\]|\\.)*`)|\b(const|let|var|function|return|if|else|for|while|new|class|of|in|await|async|true|false|null)\b|(\b\d+(?:\.\d+)?\b)|(\b[A-Za-z_$][\w$]*)(?=\()|(=>)/g;
+function paint(){let t=src.value,r='',i=0,m;RX.lastIndex=0;
+  while((m=RX.exec(t))){r+=esc(t.slice(i,m.index));const x=esc(m[0]);
+    r+= m[1]?'<span class="c">'+x+'</span>': m[2]?'<span class="s">'+x+'</span>': m[3]||m[6]?'<span class="k">'+x+'</span>': m[4]?'<span class="n">'+x+'</span>':'<span class="f">'+x+'</span>';i=m.index+m[0].length}
+  hl.innerHTML=r+esc(t.slice(i))+'\n';hl.scrollTop=src.scrollTop;hl.scrollLeft=src.scrollLeft}
+src.addEventListener('input',paint);src.addEventListener('scroll',()=>{hl.scrollTop=src.scrollTop;hl.scrollLeft=src.scrollLeft});
+src.addEventListener('keydown',e=>{
+  if(e.key==='Tab'){e.preventDefault();const s=src.selectionStart;src.setRangeText('  ',s,src.selectionEnd,'end');paint()}
+  if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();run()}});
+src.value=ORIGINAL;paint();
+// ---- execution in a Web Worker (isolated from the page, can be killed)
+let worker=null,timer=null,queue=[],pumping=false;
+function put(text,cls){const d=document.createElement('div');if(cls)d.className=cls;d.textContent=text;out.insertBefore(d,out.querySelector('.cur'))}
+function pump(){if(pumping)return;pumping=true;(function next(){const it=queue.shift();if(!it){pumping=false;return}put(it.t,it.c);setTimeout(next,70)})()}
+function stop(){if(worker){worker.terminate();worker=null}clearTimeout(timer)}
+function run(){
+  stop();queue=[];pumping=false;out.innerHTML='<span class="cur"></span>';
+  const boot='const __p=(t,c)=>postMessage({t:t,c:c});'+
+    'const __f=a=>a.map(x=>typeof x==="string"?x:(()=>{try{return typeof x==="object"&&x!==null?JSON.stringify(x,null,2):String(x)}catch(e){return String(x)}})()).join(" ");'+
+    'console.log=(...a)=>__p(__f(a),"");console.info=console.log;console.warn=(...a)=>__p(__f(a),"err");console.error=(...a)=>__p(__f(a),"err");'+
+    'try{(0,eval)('+JSON.stringify(src.value)+')}catch(e){__p(String(e),"err")}__p("__done__","");';
+  const url=URL.createObjectURL(new Blob([boot],{type:'text/javascript'}));
+  try{worker=new Worker(url)}catch(e){put('Cannot start worker: '+e.message,'err');return}
+  setTimeout(()=>URL.revokeObjectURL(url),2000);
+  const me=worker;
+  me.onmessage=e=>{const {t,c}=e.data||{};if(t==='__done__'){clearTimeout(timer);return}queue.push({t:String(t),c});pump()};
+  me.onerror=e=>{e.preventDefault();queue.push({t:e.message||'Error',c:'err'});pump()};
+  timer=setTimeout(()=>{if(worker===me){stop();queue.push({t:'⏱ stopped: took longer than 3 seconds',c:'err'});pump()}},3000);
+}
+document.getElementById('run').onclick=run;
+document.getElementById('reset').onclick=()=>{src.value=ORIGINAL;paint();out.innerHTML='<span class="cur"></span>'};
+</script></body></html>
