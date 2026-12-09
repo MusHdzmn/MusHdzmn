@@ -1,6 +1,6 @@
 <div align="center">
-  <h3>Hello World!</h3>
-  <h1>I'm Muhammad Musyaffa' Hadzaz Zaman</h1>
+  <img src="[https://capsule-render.vercel.app/api?type=rect&color=0f172a&height=140&section=header&text=Hello%20World!&fontSize=24&fontColor=38bdf8&fontAlignY=28&desc=I'm%20Muhammad%20Musyaffa'%20Hadzaz%20Zaman&descSize=34&descColor=f8fafc&descAlignY=68](https://capsule-render.vercel.app/api?type=rect&color=0f172a&height=140&section=header&text=Hello%20World!&fontSize=24&fontColor=38bdf8&fontAlignY=28&desc=I'm%20Muhammad%20Musyaffa'%20Hadzaz%20Zaman&descSize=34&descColor=f8fafc&descAlignY=68)" alt="Hello World - I'm Muhammad Musyaffa' Hadzaz Zaman" />
+  <br />
   <img src="[https://komarev.com/ghpvc/?username=MusHdzmn&style=for-the-badge&color=38bdf8&labelColor=0f172a&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=MusHdzmn&style=for-the-badge&color=38bdf8&labelColor=0f172a&label=PROFILE+VIEWS)" alt="Profile Views" />
 </div>
 
@@ -19,7 +19,7 @@
 ```json
 {
   "about_me": {
-    "role": "Informatics Student @UPNVJT | Full-Stack & AI Developer",
+    "role": "Informatics Student @ UPNVJT | Full-Stack & AI Developer",
     "summary": "Building end-to-end web applications, REST APIs, and applied machine learning models from data processing to deployment.",
     "focus_areas": [
       "Full-Stack Web & REST APIs",
@@ -36,15 +36,9 @@
 ### Tech Stack
 
 <p align="center">
-  <img src="[https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,react,vite,figma&perline=8](https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,react,vite,figma&perline=8)" alt="Frontend & UI/UX" />
-</p>
-
-<p align="center">
-  <img src="[https://skillicons.dev/icons?i=php,laravel,mysql,sqlite,postman&perline=5](https://skillicons.dev/icons?i=php,laravel,mysql,sqlite,postman&perline=5)" alt="Backend, API & Databases" />
-</p>
-
-<p align="center">
-  <img src="[https://skillicons.dev/icons?i=python,cpp,java,flutter,git,github&perline=6](https://skillicons.dev/icons?i=python,cpp,java,flutter,git,github&perline=6)" alt="Languages, Mobile & Tools" />
+  <a href="[https://skillicons.dev](https://skillicons.dev)">
+    <img src="[https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,react,vite,php,laravel,cpp,java,flutter,python,mysql,sqlite,git,github,postman,figma&perline=10](https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,react,vite,php,laravel,cpp,java,flutter,python,mysql,sqlite,git,github,postman,figma&perline=10)" alt="Tech Stack" />
+  </a>
 </p>
 
 ---
