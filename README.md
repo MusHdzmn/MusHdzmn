@@ -11,7 +11,7 @@
   <a href="https://instagram.com/musyafak_haz">
     <img src="https://img.shields.io/badge/Instagram-0f172a?style=for-the-badge&logo=instagram&logoColor=38bdf8" />
   </a>
-  <a href="mailto:musyafakhz05@gmail.com">
+  <a href="mailto:musyafakha05@gmail.com">
     <img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" />
   </a>
 </p>
@@ -29,3 +29,31 @@
     "tagline": "Keep shipping and keep iterating."
   }
 }
+```
+
+---
+
+### Tech Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,react,vite,php,laravel,cpp,java,flutter,python,mysql,sqlite,git,github,postman,figma&perline=10" />
+  </a>
+</p>
+
+---
+
+### Live Contribution Arcade
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MusHdzmn/MusHdzmn/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MusHdzmn/MusHdzmn/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/MusHdzmn/MusHdzmn/output/pacman-contribution-graph.svg" />
+  </picture>
+</div>
+
+<div align="center">
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=MusHdzmn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MusHdzmn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" />
+</div>
