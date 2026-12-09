@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hello World! I'm Muhammad Musyaffa' Hadzaz Zaman</h1>
-  <p><strong>Informatics Student @ UPNVJT | Full-Stack Web, REST API &amp; ML Enthusiast</strong></p>
+  <p><strong>Informatics Student @UPNVJT | Full-Stack Web, REST API &amp; ML Enthusiast</strong></p>
   <img src="https://komarev.com/ghpvc/?username=MusHdzmn&style=for-the-badge&color=38bdf8&labelColor=0f172a&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
